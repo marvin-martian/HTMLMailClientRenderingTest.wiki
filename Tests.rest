@@ -32,8 +32,7 @@ CSS Selectors
 -------------
 CSS Selectors - Universal
 `````````````````````````
-\*
-""
+
 CSS Selectors - Type
 ````````````````````
 E
