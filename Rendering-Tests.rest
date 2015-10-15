@@ -8,6 +8,7 @@ Any changes here will be reflected 1-to-1 in the final test document as it is di
 ----------
 
 .. contents:: Table of Contents
+              :depth: 3
 
 ----------
 
@@ -39,6 +40,10 @@ CSS Selectors
 -------------
 CSS Selectors - Universal
 `````````````````````````
+\*
+:::::::::::
+
+Here
 
 CSS Selectors - Type/Identifier
 ```````````````````````````````
