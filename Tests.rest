@@ -30,6 +30,25 @@ CSS Inclusion - CSS Rule
 ::::::::::::::::::::::: 
 CSS Selectors
 -------------
+CSS Selectors - Universal
+`````````````````````````
+\*
+""
+CSS Selectors - Type
+````````````````````
+E
+:::::::::::
+E.ClassName
+:::::::::::
+E#IdName
+:::::::::::
+CSS Selectors - Attributes
+``````````````````````````
+CSS Selectors - Pseudo Structural
+`````````````````````````````````
+CSS Selectors - Combinators
+```````````````````````````
+
 CSS Properties
 -------------
 CSS Properties - Color
