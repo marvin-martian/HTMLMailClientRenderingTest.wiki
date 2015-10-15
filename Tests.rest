@@ -54,6 +54,11 @@ E[foo~="bar"]
 E[foo^="bar"]
 :::::::::::::
 E[foo$="bar"]
+:::::::::::::
+E[foo*="bar"]
+:::::::::::::
+E[foo|="bar"]
+:::::::::::::
 CSS Selectors - Combinators
 ```````````````````````````
 E F
