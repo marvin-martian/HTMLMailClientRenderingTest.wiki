@@ -2,6 +2,9 @@
 Tests
 =====
 
+This wiki page is sacrosanct to the test document. All tests are first documented here and then implemented.
+Any changes here will be reflected 1-to-1 in the final test document as it is parsed. Please be careful when editing and keep to the established conventions.
+
 .. contents::
 
 CSS Inclusion
@@ -33,13 +36,13 @@ CSS Selectors
 CSS Selectors - Universal
 `````````````````````````
 
-CSS Selectors - Type
-````````````````````
+CSS Selectors - Type/Identifier
+```````````````````````````````
 E
 :::::::::::
-E.ClassName
+E.classname
 :::::::::::
-E#IdName
+E#identity
 :::::::::::
 CSS Selectors - Attributes
 ``````````````````````````
