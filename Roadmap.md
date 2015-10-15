@@ -17,4 +17,4 @@ The development of the tests will happen more or less in this order:
 
 4. HTML elements.
 
-Work on the supporting website and data repository will begin close to the completeion of the test document.
+Work on the supporting website and data repository will begin close to the completion of the test document.
