@@ -4,9 +4,32 @@ Tests
 
 .. contents::
 
+CSS Inclusion
+-------------
+CSS Inclusion - Style Element
+`````````````````````````````
+style in head
+:::::::::::::
+style in body
+::::::::::::: 
+CSS Inclusion - Link Element
+````````````````````````````
+link in head
+:::::::::::: 
+link in body
+:::::::::::: 
+CSS Inclusion - CSS Rule
+````````````````````````
+@import in style in head
+::::::::::::::::::::::::
+@import in style in body
+::::::::::::::::::::::::  
+@import in link in head
+::::::::::::::::::::::: 
+@import in link in body
+::::::::::::::::::::::: 
 CSS Selectors
 -------------
-
 CSS Properties
 -------------
 CSS Properties - Color
@@ -53,3 +76,5 @@ CSS Properties - Speech
 ```````````````````````
 CSS Properties - Marquee
 ````````````````````````
+HTML Elements
+-------------
