@@ -43,8 +43,6 @@ E#IdName
 :::::::::::
 CSS Selectors - Attributes
 ``````````````````````````
-CSS Selectors - Pseudo Structural
-`````````````````````````````````
 E[foo]
 :::::::::::
 E[foo="bar"]
@@ -59,6 +57,9 @@ E[foo*="bar"]
 :::::::::::::
 E[foo|="bar"]
 :::::::::::::
+CSS Selectors - Pseudo Structural
+`````````````````````````````````
+
 CSS Selectors - Combinators
 ```````````````````````````
 E F
