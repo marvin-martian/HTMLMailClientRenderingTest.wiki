@@ -17,6 +17,4 @@ The development of the tests will happen more or less in this order:
 
 4. HTML elements.
 
-All tests implemented will be first described in this wiki on the [Tests](Tests) page.
-
 Work on the supporting website and data repository will begin close to the completion of the test document.
