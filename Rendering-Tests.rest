@@ -52,6 +52,8 @@ CSS At-Rules - Miscellaneous
 ::::::::::
 @namespace
 ::::::::::
+@supports
+:::::::::
 CSS Selectors
 -------------
 CSS Selectors - Universal
