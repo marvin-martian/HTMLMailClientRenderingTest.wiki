@@ -197,12 +197,20 @@ CSS Values
 CSS Values - Color Units
 ````````````````````````
 named
+::::::
 named-x11
+:::::::::
 hex
+:::
 rgb
+:::
 rgba
+::::
 hsl
+:::
 hsla
+::::
 inherit
+:::::::
 HTML Elements
 -------------
